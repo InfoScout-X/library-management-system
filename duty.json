@@ -9,6 +9,7 @@
     "duty.json"
   ],
   "maxChangedFiles": 6,
+  "maxChangedLines": 400,
   "maxModuleOpenPrs": 1,
   "maxRepoOpenPrs": 4,
   "maxCiRetries": 2,
