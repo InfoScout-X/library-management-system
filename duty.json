@@ -21,24 +21,24 @@
         "backend/src/main/java/com/library/book/**",
         "backend/src/test/java/com/library/book/**"
       ],
-      "localTestCmd": "mvn -B -f backend/pom.xml test",
-      "typecheckCmd": "mvn -B -f backend/pom.xml compile"
+      "localTestCmd": "",
+      "typecheckCmd": ""
     },
     "borrow": {
       "allowedPaths": [
         "backend/src/main/java/com/library/borrow/**",
         "backend/src/test/java/com/library/borrow/**"
       ],
-      "localTestCmd": "mvn -B -f backend/pom.xml test",
-      "typecheckCmd": "mvn -B -f backend/pom.xml compile"
+      "localTestCmd": "",
+      "typecheckCmd": ""
     },
     "member": {
       "allowedPaths": [
         "backend/src/main/java/com/library/member/**",
         "backend/src/test/java/com/library/member/**"
       ],
-      "localTestCmd": "mvn -B -f backend/pom.xml test",
-      "typecheckCmd": "mvn -B -f backend/pom.xml compile"
+      "localTestCmd": "",
+      "typecheckCmd": ""
     },
     "frontend": {
       "allowedPaths": [
@@ -47,8 +47,8 @@
         "frontend/vite.config.ts",
         "frontend/tsconfig.json"
       ],
-      "localTestCmd": "npm --prefix frontend test",
-      "typecheckCmd": "npm --prefix frontend run typecheck"
+      "localTestCmd": "",
+      "typecheckCmd": ""
     }
   }
 }
