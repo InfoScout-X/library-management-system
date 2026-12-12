@@ -10,6 +10,7 @@
   ],
   "maxChangedFiles": 6,
   "maxChangedLines": 400,
+  "requiredChecks": ["backend-ci", "frontend-ci"],
   "maxModuleOpenPrs": 1,
   "maxRepoOpenPrs": 4,
   "maxCiRetries": 2,
